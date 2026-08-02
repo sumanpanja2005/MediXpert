@@ -143,7 +143,7 @@ const DoctorProfile = () => {
                                             </td>
                                             <td className="py-3 px-3">
                                                 <span className={`px-2 py-1 rounded text-xs text-white ${
-                                                    admission.doctorRole === 'Admitting Physician' ? 'bg-blue-500' : 'bg-green-500'
+                                                    admission.doctorRole === 'Admitting Physician' ? 'bg-orange-500' : 'bg-green-500'
                                                 }`}>
                                                     {admission.doctorRole || 'Attending Physician'}
                                                 </span>
@@ -151,7 +151,7 @@ const DoctorProfile = () => {
                                             <td className="py-3 px-3">
                                                 <span className={`px-2 py-1 rounded text-xs ${
                                                     admission.status === 'Admitted' ? 'bg-green-100 text-green-600' :
-                                                    admission.status === 'Discharged' ? 'bg-blue-100 text-blue-600' :
+                                                    admission.status === 'Discharged' ? 'bg-orange-100 text-orange-600' :
                                                     admission.status === 'Cancelled' ? 'bg-red-100 text-red-600' :
                                                     'bg-yellow-100 text-yellow-600'
                                                 }`}>

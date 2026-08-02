@@ -90,14 +90,14 @@ const MyBills = () => {
                 }
                 .header {
                     text-align: center;
-                    border-bottom: 2px solid #3B82F6;
+                    border-bottom: 2px solid #F97316;
                     padding-bottom: 20px;
                     margin-bottom: 20px;
                 }
                 .hospital-name {
                     font-size: 24px;
                     font-weight: bold;
-                    color: #3B82F6;
+                    color: #F97316;
                     margin: 0;
                 }
                 .receipt-title {
@@ -131,13 +131,13 @@ const MyBills = () => {
                     text-align: center;
                     margin: 20px 0;
                     padding: 15px;
-                    background-color: #e7f3ff;
+                    background-color: #FFEDD5;
                     border-radius: 8px;
                 }
                 .total-amount {
                     font-size: 24px;
                     font-weight: bold;
-                    color: #3B82F6;
+                    color: #F97316;
                 }
                 .status-paid {
                     background-color: #10B981;
@@ -171,7 +171,7 @@ const MyBills = () => {
                     font-size: 12px;
                 }
                 .print-button {
-                    background-color: #3B82F6;
+                    background-color: #F97316;
                     color: white;
                     padding: 10px 20px;
                     border: none;
@@ -182,7 +182,7 @@ const MyBills = () => {
                     font-size: 16px;
                 }
                 .print-button:hover {
-                    background-color: #2563EB;
+                    background-color: #EA580C;
                 }
                 @media print {
                     body { background-color: white; }
@@ -194,7 +194,7 @@ const MyBills = () => {
         <body>
             <div class="receipt-container">
                 <div class="header">
-                    <h1 class="hospital-name">ArogyaX Hospital</h1>
+                    <h1 class="hospital-name">MediXpert Hospital</h1>
                     <p class="receipt-title">Payment Receipt</p>
                 </div>
                 
@@ -260,7 +260,7 @@ const MyBills = () => {
                 <button class="print-button" onclick="window.print()">Print Receipt</button>
 
                 <div class="footer">
-                    <p>Thank you for choosing ArogyaX Hospital</p>
+                    <p>Thank you for choosing MediXpert Hospital</p>
                     <p>This is a computer-generated receipt and does not require a signature.</p>
                     <p>Generated on: ${new Date().toLocaleString()}</p>
                 </div>
@@ -282,7 +282,7 @@ const MyBills = () => {
         switch (status.toLowerCase()) {
             case 'paid': return 'text-green-600 bg-green-100'
             case 'pending': return 'text-yellow-600 bg-yellow-100'
-            case 'partially paid': return 'text-blue-600 bg-blue-100'
+            case 'partially paid': return 'text-orange-600 bg-orange-100'
             case 'overdue': return 'text-red-600 bg-red-100'
             default: return 'text-gray-600 bg-gray-100'
         }

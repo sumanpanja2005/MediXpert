@@ -75,10 +75,10 @@ const MyPrescriptions = () => {
             .patient-info, .doctor-info { display: inline-block; width: 48%; vertical-align: top; }
             .info-section { margin-bottom: 20px; }
             .info-label { font-weight: bold; color: #333; }
-            .diagnosis { background: #f8f9fa; padding: 15px; border-left: 4px solid #007bff; margin: 20px 0; }
+            .diagnosis { background: #f8f9fa; padding: 15px; border-left: 4px solid #F97316; margin: 20px 0; }
             .medications { margin: 20px 0; }
             .medication-item { border: 1px solid #ddd; margin: 10px 0; padding: 15px; border-radius: 5px; }
-            .medication-header { font-weight: bold; color: #007bff; margin-bottom: 10px; }
+            .medication-header { font-weight: bold; color: #F97316; margin-bottom: 10px; }
             .medication-details { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
             .notes { background: #fff3cd; padding: 15px; border: 1px solid #ffeaa7; border-radius: 5px; margin: 20px 0; }
             .footer { margin-top: 30px; text-align: center; font-size: 12px; color: #666; }
@@ -90,7 +90,7 @@ const MyPrescriptions = () => {
         </head>
         <body>
           <div class="header">
-            <h1>AROGYA-X HOSPITAL</h1>
+            <h1>MEDIXPERT HOSPITAL</h1>
             <h2>Medical Prescription</h2>
           </div>
           
@@ -147,7 +147,7 @@ const MyPrescriptions = () => {
 
           <div class="footer">
             <p>This prescription is generated electronically and is valid without signature.</p>
-            <p>For any queries, please contact AROGYA-X Hospital</p>
+            <p>For any queries, please contact MediXpert Hospital</p>
           </div>
         </body>
       </html>
@@ -202,7 +202,7 @@ const MyPrescriptions = () => {
               <div className='grid md:grid-cols-2 gap-6'>
                 <div>
                   <h4 className='font-medium text-gray-700 mb-2'>Diagnosis</h4>
-                  <p className='text-gray-600 bg-blue-50 p-3 rounded border-l-4 border-blue-400'>
+                  <p className='text-gray-600 bg-orange-50 p-3 rounded border-l-4 border-orange-400'>
                     {prescription.diagnosis}
                   </p>
                 </div>

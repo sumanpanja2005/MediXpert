@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "🚀 Arogya X Deployment Setup"
+echo "🚀 MediXpert Deployment Setup"
 echo "============================="
 
 # Check if git is initialized
@@ -44,8 +44,10 @@ cd ..
 echo "✅ Setup complete!"
 echo ""
 echo "Next steps:"
-echo "1. Copy .env.example to .env in each folder and fill in your values"
-echo "2. Push your code to GitHub"
-echo "3. Deploy to Render following the DEPLOYMENT.md guide"
+echo "1. Ensure local MongoDB is running (default URI: mongodb://127.0.0.1:27017/medixpert)"
+echo "2. Copy .env.example to .env in backend/frontend/admin if needed"
+echo "3. Start backend: cd backend && npm start"
+echo "4. Start admin: cd admin && npm run dev"
+echo "5. Start frontend: cd frontend && npm run dev"
 echo ""
 echo "📖 Check DEPLOYMENT.md for detailed deployment instructions"

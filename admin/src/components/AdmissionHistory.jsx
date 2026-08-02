@@ -56,7 +56,7 @@ const AdmissionHistory = ({
 
     const getStatusColor = (status) => {
         switch (status?.toLowerCase()) {
-            case 'admitted': return 'text-blue-600 bg-blue-100';
+            case 'admitted': return 'text-orange-600 bg-orange-100';
             case 'discharged': return 'text-green-600 bg-green-100';
             case 'transferred': return 'text-orange-600 bg-orange-100';
             case 'cancelled': return 'text-red-600 bg-red-100';
@@ -153,7 +153,7 @@ const AdmissionHistory = ({
             </head>
             <body>
                 <div class="header">
-                    <h1 class="title">AROGYA-X HOSPITAL</h1>
+                    <h1 class="title">MEDIXPERT HOSPITAL</h1>
                     <p class="subtitle">Admission Receipt</p>
                 </div>
                 
@@ -283,7 +283,7 @@ const AdmissionHistory = ({
             </head>
             <body>
                 <div class="header">
-                    <h1 class="title">AROGYA-X HOSPITAL</h1>
+                    <h1 class="title">MEDIXPERT HOSPITAL</h1>
                     <p class="subtitle">Final Hospital Bill</p>
                 </div>
                 
@@ -363,7 +363,7 @@ const AdmissionHistory = ({
                 </table>
                 
                 <div class="footer">
-                    <p><strong>Thank you for choosing Arogya-X Hospital</strong></p>
+                    <p><strong>Thank you for choosing MediXpert Hospital</strong></p>
                     <p>This is a computer-generated bill.</p>
                     <p>For any queries, please contact the billing department.</p>
                     <p>Generated on: ${new Date().toLocaleDateString('en-IN')} at ${new Date().toLocaleTimeString('en-IN')}</p>
@@ -378,7 +378,7 @@ const AdmissionHistory = ({
             <div className="bg-white border rounded-lg p-6">
                 <h3 className="text-lg font-semibold mb-4">{title}</h3>
                 <div className="flex justify-center py-8">
-                    <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-blue-600"></div>
+                    <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-orange-600"></div>
                 </div>
             </div>
         );
@@ -405,7 +405,7 @@ const AdmissionHistory = ({
                                         {patientId ? admission.doctorName : admission.patientName}
                                     </p>
                                     {showRole && admission.doctorRole && (
-                                        <p className="text-xs text-blue-600 font-medium">
+                                        <p className="text-xs text-orange-600 font-medium">
                                             {admission.doctorRole}
                                         </p>
                                     )}
@@ -459,7 +459,7 @@ const AdmissionHistory = ({
                                 <div className="flex flex-wrap gap-2">
                                     <button
                                         onClick={() => viewAdmissionReceipt(admission)}
-                                        className="px-3 py-1 bg-blue-500 text-white text-sm rounded hover:bg-blue-600 transition-colors"
+                                        className="px-3 py-1 bg-orange-500 text-white text-sm rounded hover:bg-orange-600 transition-colors"
                                     >
                                         View Receipt
                                     </button>

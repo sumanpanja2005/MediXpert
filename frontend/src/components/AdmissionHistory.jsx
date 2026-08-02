@@ -121,7 +121,7 @@ const AdmissionHistory = ({ backendUrl, token, title = "My Admissions" }) => {
             </head>
             <body>
                 <div class="header">
-                    <h1 class="title">AROGYA-X HOSPITAL</h1>
+                    <h1 class="title">MEDIXPERT HOSPITAL</h1>
                     <p class="subtitle">Admission Receipt</p>
                 </div>
                 
@@ -243,7 +243,7 @@ const AdmissionHistory = ({ backendUrl, token, title = "My Admissions" }) => {
             </head>
             <body>
                 <div class="header">
-                    <h1 class="title">AROGYA-X HOSPITAL</h1>
+                    <h1 class="title">MEDIXPERT HOSPITAL</h1>
                     <p class="subtitle">Final Hospital Bill</p>
                 </div>
                 
@@ -323,7 +323,7 @@ const AdmissionHistory = ({ backendUrl, token, title = "My Admissions" }) => {
                 </table>
                 
                 <div class="footer">
-                    <p><strong>Thank you for choosing Arogya-X Hospital</strong></p>
+                    <p><strong>Thank you for choosing MediXpert Hospital</strong></p>
                     <p>This is a computer-generated bill.</p>
                     <p>For any queries, please contact the billing department.</p>
                     <p>Generated on: ${new Date().toLocaleDateString('en-IN')} at ${new Date().toLocaleTimeString('en-IN')}</p>
@@ -404,7 +404,7 @@ const AdmissionHistory = ({ backendUrl, token, title = "My Admissions" }) => {
                                 <div className="flex flex-wrap gap-2">
                                     <button
                                         onClick={() => viewAdmissionReceipt(admission)}
-                                        className="px-3 py-1 bg-blue-500 text-white text-sm rounded hover:bg-blue-600 transition-colors"
+                                        className="px-3 py-1 bg-orange-500 text-white text-sm rounded hover:bg-orange-600 transition-colors"
                                     >
                                         View Receipt
                                     </button>

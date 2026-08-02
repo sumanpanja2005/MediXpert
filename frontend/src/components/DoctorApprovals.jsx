@@ -169,7 +169,7 @@ const DoctorApprovals = () => {
                                             </div>
                                         </td>
                                         <td className="px-6 py-4 whitespace-nowrap">
-                                            <span className="px-2 py-1 text-xs font-semibold bg-blue-100 text-blue-800 rounded-full">
+                                            <span className="px-2 py-1 text-xs font-semibold bg-orange-100 text-orange-800 rounded-full">
                                                 {session.sessionType}
                                             </span>
                                         </td>
@@ -227,7 +227,7 @@ const DoctorApprovals = () => {
                             <textarea
                                 value={note}
                                 onChange={(e) => setNote(e.target.value)}
-                                className="w-full p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                                className="w-full p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-orange-500 focus:border-orange-500"
                                 rows="3"
                                 placeholder={`Add a note about this ${actionType}...`}
                             />

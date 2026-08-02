@@ -122,7 +122,7 @@ const ReportingDashboard = () => {
     const exportToPDF = () => {
         try {
             const doc = new jsPDF()
-            const pageTitle = `AROGYA-X Hospital - ${reportOptions.find(opt => opt.value === selectedReport)?.label || 'Report'}`
+            const pageTitle = `MediXpert Hospital - ${reportOptions.find(opt => opt.value === selectedReport)?.label || 'Report'}`
             
             // Add title
             doc.setFontSize(16)
@@ -228,7 +228,7 @@ const ReportingDashboard = () => {
         }
     }, [aToken, selectedDateRange, customDateRange, fetchReportData])
 
-    const StatCard = ({ title, value, subtitle, color = 'blue' }) => (
+    const StatCard = ({ title, value, subtitle, color = 'orange' }) => (
         <div className={`bg-white p-6 rounded-lg border-l-4 border-${color}-500 shadow-sm hover:shadow-md transition-shadow`}>
             <div className='flex items-center justify-between'>
                 <div>
@@ -255,7 +255,7 @@ const ReportingDashboard = () => {
                     title="Total Appointments" 
                     value={reportData.appointments.total}
                     subtitle={`${reportData.appointments.pending} pending`}
-                    color="blue"
+                    color="orange"
                 />
                 <StatCard 
                     title="Active Doctors" 
@@ -334,7 +334,7 @@ const ReportingDashboard = () => {
                         </div>
                         <div className="flex justify-between items-center">
                             <span className="text-gray-600">Paid Bills</span>
-                            <span className="text-blue-600 font-semibold">{reportData.billing.paidBills}</span>
+                            <span className="text-orange-600 font-semibold">{reportData.billing.paidBills}</span>
                         </div>
                     </div>
                 </div>

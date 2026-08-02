@@ -141,7 +141,7 @@ const DoctorTelemedicine = () => {
                         
                         <p className='max-sm:hidden'>
                             <span className={`px-2 py-1 rounded text-xs ${
-                                session.sessionType === 'video' ? 'bg-blue-100 text-blue-600' :
+                                session.sessionType === 'video' ? 'bg-orange-100 text-orange-600' :
                                 session.sessionType === 'audio' ? 'bg-green-100 text-green-600' :
                                 'bg-gray-100 text-gray-600'
                             }`}>
@@ -158,7 +158,7 @@ const DoctorTelemedicine = () => {
                         <p>
                             <span className={`px-2 py-1 rounded text-xs ${
                                 session.sessionStatus === 'completed' ? 'bg-green-100 text-green-600' :
-                                session.sessionStatus === 'ongoing' ? 'bg-blue-100 text-blue-600' :
+                                session.sessionStatus === 'ongoing' ? 'bg-orange-100 text-orange-600' :
                                 session.sessionStatus === 'approved' ? 'bg-emerald-100 text-emerald-600' :
                                 session.sessionStatus === 'pending' ? 'bg-yellow-100 text-yellow-600' :
                                 session.sessionStatus === 'rejected' ? 'bg-red-100 text-red-600' :

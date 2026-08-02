@@ -1,11 +1,14 @@
 {
-  "name": "arogya-x-backend",
+  "name": "medixpert-backend",
   "version": "1.0.0",
   "main": "server.js",
   "type": "module",
   "scripts": {
+    "prestart": "node scripts/free-port.js",
     "start": "node server.js",
-    "server": "nodemon server.js"
+    "preserver": "node scripts/free-port.js",
+    "server": "nodemon server.js",
+    "seed": "node scripts/seed.js"
   },
   "author": "",
   "license": "ISC",

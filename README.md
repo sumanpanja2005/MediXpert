@@ -1,34 +1,18 @@
-# 🏥 Arogya X - Comprehensive Hospital Management System
+# 🏥 MediXpert - Comprehensive Hospital Management System
 
 <div align="center">
-  <img src="https://img.shields.io/badge/MERN-Stack-blue?style=for-the-badge" alt="MERN Stack">
+  <img src="https://img.shields.io/badge/MERN-Stack-orange?style=for-the-badge" alt="MERN Stack">
   <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
   <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" alt="Express">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for<img src="https://github.com/Aritra203.pn<img src="https://via.placeholder.com/100x100/7c3aed/ffffff?text=AD" width="100px;" alt="Aditi Das"/>
-<br />
-<sub><b>Aditi Das</b></sub>
-<br />
-<span>📊 UI/UX Designer</span>
-<br />
-<small>College Roll: 2022104</small>
-<br />
-<small>University Roll: CU2022104</small>"100px;" alt="Aritra Konar"/>
-<br />
-<sub><b>Aritra Konar</b></sub>
-<br />
-<span>🚀 Project Lead & Full Stack Developer</span>
-<br />
-<small>College Roll: 2022001</small>
-<br />
-<small>University Roll: CU2022001</small>e&logo=node.js&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
 </div>
 
 ## 🌟 Overview
 
-**Arogya X** is a state-of-the-art Hospital Management System designed to revolutionize healthcare operations. Built with the powerful MERN stack, this comprehensive solution streamlines every aspect of hospital management - from patient registration to billing, making healthcare delivery more efficient, secure, and patient-centered.
+**MediXpert** is a state-of-the-art Hospital Management System designed to revolutionize healthcare operations. Built with the powerful MERN stack, this comprehensive solution streamlines every aspect of hospital management - from patient registration to billing, making healthcare delivery more efficient, secure, and patient-centered.
 
-> *"Transforming Healthcare Through Technology"* - Arogya X bridges the gap between traditional healthcare and modern digital solutions.
+> *"Transforming Healthcare Through Technology"* - MediXpert bridges the gap between traditional healthcare and modern digital solutions.
 
 ## ✨ Core Features
 
@@ -128,7 +112,7 @@
 
 ### **Application Structure**
 ```
-🏥 Arogya X Hospital Management System
+🏥 MediXpert Hospital Management System
 │
 ├── 👨‍💼 Admin Panel (Port: 5173)
 │   ├── Dashboard & Analytics
@@ -147,7 +131,7 @@
 │   ├── Doctor Search
 │   └── Profile Management
 │
-└── 🔧 Backend API (Port: 4000)
+└── 🔧 Backend API (Port: 4001)
     ├── Authentication Services
     ├── Appointment Management
     ├── Patient Records API
@@ -363,8 +347,8 @@ npm install
 # Create environment file
 cp .env.example .env
 
-# Configure your .env file
-MONGODB_URI=your_mongodb_connection_string
+# Configure your .env file (local MongoDB is the default)
+MONGODB_URI=mongodb://127.0.0.1:27017/medixpert
 JWT_SECRET=your_super_secure_jwt_secret
 CLOUDINARY_NAME=your_cloudinary_name
 CLOUDINARY_API_KEY=your_cloudinary_api_key
@@ -372,7 +356,7 @@ CLOUDINARY_SECRET_KEY=your_cloudinary_secret_key
 
 # Start the backend server
 npm start
-# Server runs on http://localhost:4000
+# Server runs on http://localhost:4001
 ```
 
 #### 3️⃣ **Admin Panel Setup**
@@ -384,7 +368,7 @@ cd admin
 npm install
 
 # Create environment file
-echo "VITE_BACKEND_URL=http://localhost:4000" > .env
+echo "VITE_BACKEND_URL=http://localhost:4001" > .env
 
 # Start admin panel
 npm run dev
@@ -400,7 +384,7 @@ cd frontend
 npm install
 
 # Create environment file
-echo "VITE_BACKEND_URL=http://localhost:4000" > .env
+echo "VITE_BACKEND_URL=http://localhost:4001" > .env
 
 # Start frontend application
 npm run dev
@@ -415,7 +399,7 @@ docker-compose up --build
 # Access applications
 # Admin: http://localhost:5173
 # Frontend: http://localhost:5174
-# Backend: http://localhost:4000
+# Backend: http://localhost:4001
 ```
 
 ## 🎯 Key Features Deep Dive
@@ -500,7 +484,7 @@ POST   /api/user/pay-bill       # Patient bill payment
 MONGODB_URI=mongodb+srv://...
 JWT_SECRET=your_production_jwt_secret
 NODE_ENV=production
-PORT=4000
+PORT=4001
 CLOUDINARY_NAME=your_cloudinary_name
 CLOUDINARY_API_KEY=your_api_key
 CLOUDINARY_SECRET_KEY=your_secret_key
@@ -515,10 +499,11 @@ npm run build
 VITE_BACKEND_URL=https://your-backend-url.com
 ```
 
-#### **Database Setup (MongoDB Atlas)**
-```javascript
-// Connection string format
-mongodb+srv://<username>:<password>@cluster.mongodb.net/arogyax
+#### **Database Setup (Local MongoDB)**
+```bash
+# Install MongoDB Community Server, then start the MongoDB service.
+# Default local connection string used by this project:
+mongodb://127.0.0.1:27017/medixpert
 ```
 
 ## 🔧 Development Guidelines
@@ -588,129 +573,6 @@ DEBUG=false
 
 ## 👥 Contributors
 
-### **Project Team**
-
-<table>
-<tr>
-<td align="center">
-<img src="https://github.com/Aritra203.png" width="100px;" alt="Aritra Konar"/>
-<br />
-<sub><b>Aritra Konar</b></sub>
-<br />
-<span>🚀 Project Lead & Full Stack Developer</span>
-<br />
-<small>College Roll: 20223037</small>
-<br />
-<small>University Roll: 222260240146</small>
-</td>
-<td align="center">
-<img src="https://github.com/rajdip29.png" width="100px;" alt="Rajdip Dutta"/>
-<br />
-<sub><b>Rajdip Dutta</b></sub>
-<br />
-<span>💻 Backend Developer</span>
-<br />
-<small>College Roll: 20223034</small>
-<br />
-<small>University Roll: 222260240143</small>
-</td>
-<td align="center">
-<img src="https://github.com/Indro1729.png" width="100px;" alt="Indranil Saha"/>
-<br />
-<sub><b>Indranil Saha</b></sub>
-<br />
-<span>🎨 Frontend Developer</span>
-<br />
-<small>College Roll: 20223035</small>
-<br />
-<small>University Roll: 222260240144</small>
-</td>
-<td align="center">
-<img src="https://github.com/Abhijit965.png" width="100px;" alt="Abhijit Kayal"/>
-<br />
-<sub><b>Abhijit Kayal</b></sub>
-<br />
-<span>🗄️ Database Designer</span>
-<br />
-<small>College Roll: 20223036</small>
-<br />
-<small>University Roll: 222260240145</small>
-</td>
-<td align="center">
-<img src="https://github.com/daditi76.png" width="100px;" alt="Aditi Das"/>
-<br />
-<sub><b>Aditi Das</b></sub>
-<br />
-<span>📊 UI/UX Designer</span>
-<br />
-<small>College Roll: 20223038</small>
-<br />
-<small>University Roll: 222260240147</small>
-</td>
-</tr>
-</table>
-
-### **Contributor Roles & Responsibilities**
-
-#### 🚀 **Project Lead - Aritra Konar**
-- Overall project architecture and design
-- Full-stack development coordination
-- Code review and quality assurance
-- Team leadership and project management
-
-#### 💻 **Backend Development - Rajdip Dutta**
-- API development and database integration
-- Authentication systems implementation
-- Server optimization and security
-- Backend testing frameworks
-
-#### 🎨 **Frontend Development - Indranil Saha**
-- React components development
-- Responsive design implementation
-- User interface optimization
-- Frontend state management
-
-#### 🗄️ **Database Design - Abhijit Kayal**
-- MongoDB schema design and data modeling
-- Database performance optimization
-- Data architecture and relationships
-- Query optimization and indexing
-
-#### 📊 **UI/UX Design - Aditi Das**
-- User interface design and prototyping
-- User experience optimization
-- Design systems and guidelines
-- Visual design and branding
-
-
-
-## 🤝 Contributing
-
-We welcome contributions! Please follow these guidelines:
-
-1. **Fork the Repository**
-2. **Create Feature Branch**: `git checkout -b feature/amazing-feature`
-3. **Commit Changes**: `git commit -m 'Add amazing feature'`
-4. **Push to Branch**: `git push origin feature/amazing-feature`
-5. **Open Pull Request**
-
-### **Contribution Areas**
-- 🐛 Bug fixes and improvements
-- ✨ New feature development
-- 📚 Documentation updates
-- 🧪 Test coverage improvement
-- 🎨 UI/UX enhancements
-
-## 📞 Support & Contact
-
-- **GitHub Issues**: [Report bugs or request features](https://github.com/Aritra203/arogyax/issues)
-- **Documentation**: [Wiki and guides](https://github.com/Aritra203/arogyax/wiki)
-- **Community**: [Discussions and Q&A](https://github.com/Aritra203/arogyax/discussions)
-
-## 🏷️ Keywords & Tags
-
-`Hospital Management` • `MERN Stack` • `Healthcare Technology` • `MongoDB` • `Express.js` • `React.js` • `Node.js` • `Patient Records` • `Appointment Booking` • `Medical Billing` • `Healthcare Analytics` • `HIPAA Compliance` • `JWT Authentication` • `Medical Software` • `Digital Health`
-
 ## 📄 License
 
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
@@ -719,7 +581,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 <div align="center">
   <h3>🌟 Made with ❤️ for Better Healthcare 🌟</h3>
-  <p><strong>Arogya X</strong> - Empowering Healthcare Through Technology</p>
+  <p><strong>MediXpert</strong> - Empowering Healthcare Through Technology</p>
   
   <a href="https://github.com/Aritra203/arogyax">⭐ Star this repository if you found it helpful!</a>
 </div>

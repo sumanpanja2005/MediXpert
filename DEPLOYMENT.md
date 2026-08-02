@@ -1,4 +1,4 @@
-# Deploying Arogya X to Render
+# Deploying MediXpert to Render
 
 ## Prerequisites
 1. GitHub account
@@ -12,7 +12,7 @@
    ```bash
    git init
    git add .
-   git commit -m "Initial commit - Arogya X Hospital Management System"
+   git commit -m "Initial commit - MediXpert Hospital Management System"
    git branch -M main
    git remote add origin https://github.com/YOUR-USERNAME/arogya-x.git
    git push -u origin main
@@ -24,7 +24,7 @@
 2. Click "New" → "Web Service"
 3. Connect your GitHub repository
 4. Configure the service:
-   - **Name**: arogya-x-backend
+   - **Name**: medixpert-backend
    - **Environment**: Node
    - **Root Directory**: backend
    - **Build Command**: `npm install`
@@ -32,7 +32,7 @@
 
 5. Set Environment Variables:
    - NODE_ENV: production
-   - MONGODB_URI: your_mongodb_atlas_connection_string
+   - MONGODB_URI: mongodb://127.0.0.1:27017/medixpert (local) or your production MongoDB URI
    - CLOUDINARY_API_KEY: your_cloudinary_api_key
    - CLOUDINARY_API_SECRET: your_cloudinary_api_secret
    - CLOUDINARY_NAME: your_cloudinary_name
@@ -41,7 +41,7 @@
    - RAZORPAY_KEY_SECRET: your_razorpay_secret
    - STRIPE_SECRET_KEY: your_stripe_secret_key
    - CURRENCY: inr
-   - ADMIN_EMAIL: admin@arogya-x.com
+   - ADMIN_EMAIL: admin@medixpert.com
    - ADMIN_PASSWORD: admin123
    - PORT: 10000
 
@@ -53,7 +53,7 @@
 1. Click "New" → "Static Site"
 2. Connect your GitHub repository
 3. Configure:
-   - **Name**: arogya-x-frontend
+   - **Name**: medixpert-frontend
    - **Root Directory**: frontend
    - **Build Command**: `npm run build`
    - **Publish Directory**: dist
@@ -106,6 +106,6 @@ VITE_RAZORPAY_KEY_ID=your_razorpay_key
 - File Storage: Cloudinary free tier (25GB monthly bandwidth)
 
 Your application will be live at:
-- Backend: https://arogya-x-backend.onrender.com
-- Frontend: https://arogya-x-frontend.vercel.app
-- Admin: https://arogya-x-admin.vercel.app
+- Backend: https://medixpert-backend.onrender.com
+- Frontend: https://medixpert-frontend.vercel.app
+- Admin: https://medixpert-admin.vercel.app

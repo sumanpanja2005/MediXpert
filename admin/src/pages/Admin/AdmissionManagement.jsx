@@ -236,7 +236,7 @@ const AdmissionManagement = () => {
                     body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; }
                     .header { text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px; }
                     .section { margin-bottom: 25px; }
-                    .section h3 { background-color: #f0f0f0; padding: 10px; margin: 0 0 15px 0; border-left: 4px solid #007bff; }
+                    .section h3 { background-color: #f0f0f0; padding: 10px; margin: 0 0 15px 0; border-left: 4px solid #F97316; }
                     .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
                     .info-item { margin-bottom: 10px; }
                     .label { font-weight: bold; color: #333; }
@@ -250,7 +250,7 @@ const AdmissionManagement = () => {
             </head>
             <body>
                 <div class="header">
-                    <h1>Arogya X Hospital</h1>
+                    <h1>MediXpert Hospital</h1>
                     <h2>Admission Details</h2>
                     <p><strong>Admission ID:</strong> ${admission.admissionId || 'N/A'}</p>
                 </div>
@@ -368,7 +368,7 @@ const AdmissionManagement = () => {
                 </div>
 
                 <div class="no-print">
-                    <button onclick="setTimeout(() => window.print(), 500)" style="background-color: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">Print Details</button>
+                    <button onclick="setTimeout(() => window.print(), 500)" style="background-color: #F97316; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">Print Details</button>
                     <button onclick="window.close()" style="background-color: #6c757d; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-left: 10px;">Close</button>
                 </div>
             </body>
@@ -399,14 +399,14 @@ const AdmissionManagement = () => {
                 <style>
                     body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.4; }
                     .receipt-header { text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 15px; }
-                    .receipt-title { background-color: #007bff; color: white; padding: 15px; margin: 0 0 20px 0; text-align: center; }
+                    .receipt-title { background-color: #F97316; color: white; padding: 15px; margin: 0 0 20px 0; text-align: center; }
                     .receipt-section { margin-bottom: 20px; border: 1px solid #ddd; padding: 15px; }
                     .receipt-row { display: flex; justify-content: space-between; margin-bottom: 8px; padding: 5px 0; border-bottom: 1px dotted #ccc; }
                     .receipt-row:last-child { border-bottom: none; }
                     .label { font-weight: bold; }
                     .value { text-align: right; }
-                    .total-section { background-color: #f8f9fa; border: 2px solid #007bff; padding: 15px; margin-top: 20px; }
-                    .total-amount { font-size: 1.2em; font-weight: bold; color: #007bff; }
+                    .total-section { background-color: #f8f9fa; border: 2px solid #F97316; padding: 15px; margin-top: 20px; }
+                    .total-amount { font-size: 1.2em; font-weight: bold; color: #F97316; }
                     .footer { margin-top: 30px; text-align: center; font-size: 0.9em; color: #666; }
                     .no-print { margin-top: 30px; text-align: center; }
                     @media print { .no-print { display: none; } }
@@ -414,9 +414,9 @@ const AdmissionManagement = () => {
             </head>
             <body>
                 <div class="receipt-header">
-                    <h1>Arogya X Hospital</h1>
+                    <h1>MediXpert Hospital</h1>
                     <p>123 Healthcare Street, Medical City, MC 12345</p>
-                    <p>Phone: +91 98765 43210 | Email: info@arogyax.com</p>
+                    <p>Phone: +91 98765 43210 | Email: info@medixpert.com</p>
                 </div>
 
                 <div class="receipt-title">
@@ -501,11 +501,11 @@ const AdmissionManagement = () => {
                 <div class="footer">
                     <p><strong>Note:</strong> This is an estimated bill. Final amount may vary based on additional services and treatments.</p>
                     <p>Receipt generated on: ${currentDate}</p>
-                    <p>Thank you for choosing Arogya X Hospital for your healthcare needs.</p>
+                    <p>Thank you for choosing MediXpert Hospital for your healthcare needs.</p>
                 </div>
 
                 <div class="no-print">
-                    <button onclick="setTimeout(() => window.print(), 500)" style="background-color: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">Print Receipt</button>
+                    <button onclick="setTimeout(() => window.print(), 500)" style="background-color: #F97316; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">Print Receipt</button>
                     <button onclick="window.close()" style="background-color: #6c757d; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-left: 10px;">Close</button>
                 </div>
             </body>
@@ -601,7 +601,7 @@ const AdmissionManagement = () => {
 
     const getStatusColor = (status) => {
         switch (status) {
-            case 'Admitted': return 'text-blue-500'
+            case 'Admitted': return 'text-orange-500'
             case 'Discharged': return 'text-green-500'
             case 'Transferred': return 'text-orange-500'
             case 'Cancelled': return 'text-red-500'
@@ -619,7 +619,7 @@ const AdmissionManagement = () => {
                         setEditingAdmission(null)
                         resetForm()
                     }}
-                    className='bg-primary text-white px-4 py-2 rounded hover:bg-blue-600'
+                    className='bg-primary text-white px-4 py-2 rounded hover:bg-orange-600'
                 >
                     New Admission
                 </button>
@@ -1093,7 +1093,7 @@ const AdmissionManagement = () => {
                                 </button>
                                 <button
                                     type='submit'
-                                    className='px-6 py-2 bg-primary text-white rounded hover:bg-blue-600'
+                                    className='px-6 py-2 bg-primary text-white rounded hover:bg-orange-600'
                                 >
                                     {editingAdmission ? 'Update' : 'Create'} Admission
                                 </button>
@@ -1138,7 +1138,7 @@ const AdmissionManagement = () => {
                             </button>
                             <button
                                 onClick={() => editAdmission(admission)}
-                                className='text-blue-500 hover:text-blue-700 text-xs px-2 py-1 border border-blue-500 rounded'
+                                className='text-orange-500 hover:text-orange-700 text-xs px-2 py-1 border border-orange-500 rounded'
                             >
                                 Edit
                             </button>

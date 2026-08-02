@@ -38,7 +38,7 @@ const Navbar = () => {
         </NavLink>
         {/* <li 
           onClick={() => window.open('http://localhost:5174/', '_blank')} 
-          className='py-1 cursor-pointer bg-gradient-to-r from-primary to-blue-600 text-white px-4 rounded-full hover:from-blue-600 hover:to-primary transform hover:scale-105 transition-all duration-300 shadow-md hover:shadow-lg'
+          className='py-1 cursor-pointer bg-gradient-to-r from-primary to-orange-600 text-white px-4 rounded-full hover:from-orange-600 hover:to-primary transform hover:scale-105 transition-all duration-300 shadow-md hover:shadow-lg'
         >
           ADMIN PANEL
           <hr className='border-none outline-none h-0.5 bg-primary w-3/5 m-auto hidden' />
@@ -87,7 +87,7 @@ const Navbar = () => {
                 setShowMenu(false);
                 window.open('http://localhost:5174/', '_blank');
               }} 
-              className='px-6 py-3 rounded-full bg-gradient-to-r from-primary to-blue-600 text-white cursor-pointer hover:from-blue-600 hover:to-primary transform hover:scale-105 transition-all duration-300 shadow-md hover:shadow-lg font-medium'
+              className='px-6 py-3 rounded-full bg-gradient-to-r from-primary to-orange-600 text-white cursor-pointer hover:from-orange-600 hover:to-primary transform hover:scale-105 transition-all duration-300 shadow-md hover:shadow-lg font-medium'
             >
               ADMIN PANEL
             </p>

@@ -178,7 +178,7 @@ const DoctorPrescriptions = () => {
                 <button
                   type='button'
                   onClick={addMedication}
-                  className='text-blue-600 hover:text-blue-700 text-sm'
+                  className='text-orange-600 hover:text-orange-700 text-sm'
                 >
                   + Add Medication
                 </button>
@@ -280,7 +280,7 @@ const DoctorPrescriptions = () => {
             <div className='flex gap-4'>
               <button
                 type='submit'
-                className='bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700'
+                className='bg-orange-600 text-white px-6 py-2 rounded-lg hover:bg-orange-700'
               >
                 Create Prescription
               </button>
@@ -330,7 +330,7 @@ const DoctorPrescriptions = () => {
                 ) : (
                   <button
                     onClick={() => handleCreatePrescription(item)}
-                    className='bg-blue-600 text-white px-3 py-1 rounded text-xs hover:bg-blue-700'
+                    className='bg-orange-600 text-white px-3 py-1 rounded text-xs hover:bg-orange-700'
                   >
                     Create Prescription
                   </button>
@@ -367,7 +367,7 @@ const DoctorPrescriptions = () => {
               <p>{item.medications.length} medicine(s)</p>
               <button
                 onClick={() => window.open(`${backendUrl}/api/prescription/${item._id}`, '_blank')}
-                className='text-blue-600 hover:text-blue-700 text-xs'
+                className='text-orange-600 hover:text-orange-700 text-xs'
               >
                 View Details
               </button>

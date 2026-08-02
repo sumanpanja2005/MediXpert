@@ -9,15 +9,15 @@ const About = () => {
         <div className='my-10 flex flex-col md:flex-row gap-12'>
             <img className='w-full md:max-w-[360px]' src={assets.about_image} alt="" />
             <div className='flex flex-col justify-center gap-6 md:w-2/4 text-sm text-gray-600'>
-                <p>Welcome To Arogya X, Your Trusted Partner In Managing Your HealthCare Needs Conveniently And Efficiently.
-                    At Arogya X, We Understand The Challenges Individuals Face When It Comes To Scheduling Doctor Appointments And Managing Their Health Records.
+                <p>Welcome To MediXpert, Your Trusted Partner In Managing Your HealthCare Needs Conveniently And Efficiently.
+                    At MediXpert, We Understand The Challenges Individuals Face When It Comes To Scheduling Doctor Appointments And Managing Their Health Records.
                 </p>
-                <p>Arogya X Is Commited To Excellence In Healthcare Technology.
+                <p>MediXpert Is Commited To Excellence In Healthcare Technology.
                     We Continously Strive To Enhance Our Platform, Integrating The Latest Advancements To Improve User Experience And Deliver Superior Service.
-                    Whether You are Booking Your First Appointment Or Managing Ongoing Care, Arogya X Is Here To Support You Every Step Of The Way.
+                    Whether You are Booking Your First Appointment Or Managing Ongoing Care, MediXpert Is Here To Support You Every Step Of The Way.
                 </p>
                 <b className='text-gray-800'>Our Vision</b>
-                <p>Our Vision At Arogya X Is To Create A Seamless HealthCare Experience For Every User.
+                <p>Our Vision At MediXpert Is To Create A Seamless HealthCare Experience For Every User.
                     We Aim To Bridge The Gap Between Patients And HealthCare Providers, Making It Easier For You To Access The Care You Need, When You Need It.
                 </p>
             </div>

@@ -99,7 +99,7 @@ const MyProfile = () => {
                 <div className='grid grid-cols-1 md:grid-cols-2 gap-4'>
                     <div>
                         <p className='font-medium text-gray-700'>Email:</p>
-                        <p className='text-blue-500'>{userData.email}</p>
+                        <p className='text-orange-500'>{userData.email}</p>
                     </div>
                     <div>
                         <p className='font-medium text-gray-700'>Phone:</p>

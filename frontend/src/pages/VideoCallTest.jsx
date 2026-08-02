@@ -34,7 +34,7 @@ const VideoCallTest = () => {
                                 type="text"
                                 value={sessionId}
                                 onChange={(e) => setSessionId(e.target.value)}
-                                className="w-full p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                                className="w-full p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-orange-500 focus:border-orange-500"
                                 placeholder="Enter session ID"
                             />
                         </div>
@@ -46,7 +46,7 @@ const VideoCallTest = () => {
                             <select
                                 value={userType}
                                 onChange={(e) => setUserType(e.target.value)}
-                                className="w-full p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                                className="w-full p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-orange-500 focus:border-orange-500"
                             >
                                 <option value="patient">Patient</option>
                                 <option value="doctor">Doctor</option>
@@ -55,7 +55,7 @@ const VideoCallTest = () => {
 
                         <button
                             onClick={handleStartCall}
-                            className="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-4 rounded-md transition duration-200"
+                            className="w-full bg-orange-600 hover:bg-orange-700 text-white font-medium py-3 px-4 rounded-md transition duration-200"
                         >
                             Start Video Call
                         </button>

@@ -1,53 +1,45 @@
 import mongoose from "mongoose";
 
+const DEFAULT_MONGODB_URI = "mongodb://127.0.0.1:27017/medixpert";
+
 const connectDB = async () => {
     try {
-        // Set connection options
         const options = {
-            serverSelectionTimeoutMS: 30000, // 30 seconds timeout
+            serverSelectionTimeoutMS: 10000,
             socketTimeoutMS: 45000,
             maxPoolSize: 10,
-            retryWrites: true,
-        }
+        };
 
-        mongoose.connection.on('connected', () => {
-            console.log("✅ Database Connected Successfully")
-        })
+        mongoose.connection.on("connected", () => {
+            console.log("✅ Database Connected Successfully");
+        });
 
-        mongoose.connection.on('error', (err) => {
-            console.log("❌ Database connection error:", err.message)
-        })
+        mongoose.connection.on("error", (err) => {
+            console.log("❌ Database connection error:", err.message);
+        });
 
-        mongoose.connection.on('disconnected', () => {
-            console.log("⚠️ Database disconnected")
-        })
+        mongoose.connection.on("disconnected", () => {
+            console.log("⚠️ Database disconnected");
+        });
 
-        console.log("🔄 Attempting to connect to MongoDB...")
-        console.log("MongoDB URI:", process.env.MONGODB_URI ? "Found" : "Not found")
-        
-        const mongoUri = process.env.MONGODB_URI
-        
-        if (!mongoUri) {
-            throw new Error("MONGODB_URI environment variable is not set")
-        }
-        
-        await mongoose.connect(mongoUri, options)
-        
+        const mongoUri = process.env.MONGODB_URI || DEFAULT_MONGODB_URI;
+
+        console.log("🔄 Attempting to connect to MongoDB...");
+        console.log("MongoDB URI:", mongoUri.replace(/\/\/.*@/, "//***@"));
+
+        await mongoose.connect(mongoUri, options);
     } catch (error) {
-        console.log("❌ MongoDB connection failed:", error.message)
-        
-        // Provide helpful suggestions based on error type
-        if (error.message.includes('IP')) {
-            console.log("💡 Suggestion: Check if your IP is whitelisted in MongoDB Atlas")
-        } else if (error.message.includes('authentication')) {
-            console.log("💡 Suggestion: Check your MongoDB username/password")
-        } else if (error.message.includes('SSL') || error.message.includes('TLS')) {
-            console.log("💡 Suggestion: There might be a network/firewall issue")
+        console.log("❌ MongoDB connection failed:", error.message);
+
+        if (error.message.includes("ECONNREFUSED") || error.message.includes("connect")) {
+            console.log("💡 Suggestion: Start local MongoDB (Windows service 'MongoDB' or run mongod)");
+            console.log("💡 Default local URI:", DEFAULT_MONGODB_URI);
+        } else if (error.message.includes("authentication")) {
+            console.log("💡 Suggestion: Check your MongoDB username/password in MONGODB_URI");
         }
-        
-        // Exit process if connection fails
-        process.exit(1)
+
+        process.exit(1);
     }
-}
+};
 
 export default connectDB;

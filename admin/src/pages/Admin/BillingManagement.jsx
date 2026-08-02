@@ -226,9 +226,9 @@ const BillingManagement = () => {
                 </head>
                 <body>
                     <div class="header">
-                        <div class="company-name">Arogya X Hospital</div>
+                        <div class="company-name">MediXpert Hospital</div>
                         <div>Healthcare Management System</div>
-                        <div>Phone: +91 1234567890 | Email: info@arogyax.com</div>
+                        <div>Phone: +91 1234567890 | Email: info@medixpert.com</div>
                     </div>
                     
                     <div class="bill-info">
@@ -296,10 +296,10 @@ const BillingManagement = () => {
                     ${bill.notes ? `<div style="margin-top: 20px;"><strong>Notes:</strong> ${bill.notes}</div>` : ''}
                     
                     <div class="footer">
-                        <p>Thank you for choosing Arogya X Hospital!</p>
+                        <p>Thank you for choosing MediXpert Hospital!</p>
                         <p>This is a computer generated bill.</p>
                         <div class="no-print" style="margin-top: 20px;">
-                            <button onclick="window.print()" style="background: #007bff; color: white; padding: 10px 20px; border: none; cursor: pointer;">Print Receipt</button>
+                            <button onclick="window.print()" style="background: #F97316; color: white; padding: 10px 20px; border: none; cursor: pointer;">Print Receipt</button>
                             <button onclick="window.close()" style="background: #6c757d; color: white; padding: 10px 20px; border: none; cursor: pointer; margin-left: 10px;">Close</button>
                         </div>
                     </div>
@@ -389,7 +389,7 @@ const BillingManagement = () => {
                         setEditingBill(null)
                         resetForm()
                     }}
-                    className='bg-primary text-white px-4 py-2 rounded hover:bg-blue-600'
+                    className='bg-primary text-white px-4 py-2 rounded hover:bg-orange-600'
                 >
                     Create New Bill
                 </button>
@@ -735,7 +735,7 @@ const BillingManagement = () => {
                                 </button>
                                 <button
                                     type='submit'
-                                    className='px-6 py-2 bg-primary text-white rounded hover:bg-blue-600'
+                                    className='px-6 py-2 bg-primary text-white rounded hover:bg-orange-600'
                                 >
                                     {editingBill ? 'Update' : 'Create'} Bill
                                 </button>
@@ -771,7 +771,7 @@ const BillingManagement = () => {
                         <div className='flex gap-1 flex-wrap'>
                             <button
                                 onClick={() => editBill(bill)}
-                                className='text-blue-500 hover:text-blue-700 text-xs'
+                                className='text-orange-500 hover:text-orange-700 text-xs'
                             >
                                 Edit
                             </button>

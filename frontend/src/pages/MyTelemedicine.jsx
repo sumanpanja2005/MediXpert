@@ -286,7 +286,7 @@ const MyTelemedicine = () => {
                                 <p className='text-zinc-700 font-medium mt-1'>
                                     Status: <span className={`text-xs px-2 py-1 rounded ${
                                         session.sessionStatus === 'completed' ? 'bg-green-100 text-green-600' :
-                                        session.sessionStatus === 'ongoing' ? 'bg-blue-100 text-blue-600' :
+                                        session.sessionStatus === 'ongoing' ? 'bg-orange-100 text-orange-600' :
                                         session.sessionStatus === 'approved' ? 'bg-emerald-100 text-emerald-600' :
                                         session.sessionStatus === 'pending' ? 'bg-yellow-100 text-yellow-600' :
                                         session.sessionStatus === 'rejected' ? 'bg-red-100 text-red-600' :
@@ -303,9 +303,9 @@ const MyTelemedicine = () => {
                                 </p>
                                 
                                 {session.prescriptionNotes && (
-                                    <div className='mt-2 p-2 bg-blue-50 rounded'>
-                                        <p className='text-xs font-medium text-blue-800'>Prescription Notes:</p>
-                                        <p className='text-xs text-blue-600'>{session.prescriptionNotes}</p>
+                                    <div className='mt-2 p-2 bg-orange-50 rounded'>
+                                        <p className='text-xs font-medium text-orange-800'>Prescription Notes:</p>
+                                        <p className='text-xs text-orange-600'>{session.prescriptionNotes}</p>
                                     </div>
                                 )}
 

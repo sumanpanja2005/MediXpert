@@ -172,7 +172,7 @@ const StaffManagement = () => {
                         setEditingStaff(null)
                         resetForm()
                     }}
-                    className='bg-primary text-white px-4 py-2 rounded hover:bg-blue-600'
+                    className='bg-primary text-white px-4 py-2 rounded hover:bg-orange-600'
                 >
                     Add New Staff
                 </button>
@@ -414,7 +414,7 @@ const StaffManagement = () => {
                                 </button>
                                 <button
                                     type='submit'
-                                    className='px-6 py-2 bg-primary text-white rounded hover:bg-blue-600'
+                                    className='px-6 py-2 bg-primary text-white rounded hover:bg-orange-600'
                                 >
                                     {editingStaff ? 'Update' : 'Add'} Staff Member
                                 </button>
@@ -455,7 +455,7 @@ const StaffManagement = () => {
                         <div className='flex gap-2'>
                             <button
                                 onClick={() => editStaff(member)}
-                                className='text-blue-500 hover:text-blue-700'
+                                className='text-orange-500 hover:text-orange-700'
                             >
                                 Edit
                             </button>

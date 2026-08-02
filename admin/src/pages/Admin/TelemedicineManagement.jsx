@@ -116,7 +116,7 @@ const TelemedicineManagement = () => {
     const getStatusColor = (status) => {
         switch (status) {
             case 'scheduled': return 'text-orange-600 bg-orange-100';
-            case 'ongoing': return 'text-blue-600 bg-blue-100';
+            case 'ongoing': return 'text-orange-600 bg-orange-100';
             case 'completed': return 'text-green-600 bg-green-100';
             case 'cancelled': return 'text-red-600 bg-red-100';
             default: return 'text-gray-600 bg-gray-100';
@@ -285,7 +285,7 @@ const TelemedicineManagement = () => {
                     <div className='grid grid-cols-1 md:grid-cols-4 gap-6 mb-6'>
                         <div className='bg-white p-6 rounded-lg shadow-md'>
                             <h3 className='text-sm text-gray-500 mb-2'>Total Sessions</h3>
-                            <p className='text-2xl font-bold text-blue-600'>{sessions.length}</p>
+                            <p className='text-2xl font-bold text-orange-600'>{sessions.length}</p>
                         </div>
                         <div className='bg-white p-6 rounded-lg shadow-md'>
                             <h3 className='text-sm text-gray-500 mb-2'>Active Sessions</h3>

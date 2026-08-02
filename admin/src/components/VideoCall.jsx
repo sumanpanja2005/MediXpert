@@ -238,7 +238,7 @@ const VideoCall = ({ sessionId, userType, onEndCall }) => {
                             key={index}
                             className={`p-2 rounded-lg max-w-xs ${
                                 msg.sender === userType
-                                    ? 'bg-blue-500 text-white ml-auto'
+                                    ? 'bg-orange-500 text-white ml-auto'
                                     : 'bg-gray-200 text-gray-800'
                             }`}
                         >
@@ -262,7 +262,7 @@ const VideoCall = ({ sessionId, userType, onEndCall }) => {
                         />
                         <button
                             onClick={sendMessage}
-                            className="bg-blue-500 text-white px-4 py-2 rounded-lg text-sm"
+                            className="bg-orange-500 text-white px-4 py-2 rounded-lg text-sm"
                         >
                             Send
                         </button>

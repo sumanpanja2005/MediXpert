@@ -267,7 +267,7 @@ const InventoryManagement = () => {
                             setEditingItem(null)
                             resetForm()
                         }}
-                        className='bg-primary text-white px-4 py-2 rounded hover:bg-blue-600'
+                        className='bg-primary text-white px-4 py-2 rounded hover:bg-orange-600'
                     >
                         Add New Item
                     </button>
@@ -572,7 +572,7 @@ const InventoryManagement = () => {
                                 </button>
                                 <button
                                     type='submit'
-                                    className='px-6 py-2 bg-primary text-white rounded hover:bg-blue-600'
+                                    className='px-6 py-2 bg-primary text-white rounded hover:bg-orange-600'
                                 >
                                     {editingItem ? 'Update' : 'Add'} Item
                                 </button>
@@ -610,7 +610,7 @@ const InventoryManagement = () => {
                         <div className='flex gap-1'>
                             <button
                                 onClick={() => editItem(item)}
-                                className='text-blue-500 hover:text-blue-700 text-xs'
+                                className='text-orange-500 hover:text-orange-700 text-xs'
                             >
                                 Edit
                             </button>

@@ -16,7 +16,7 @@ import telemedicineRouter from "./routes/telemedicineRoute.js"
 
 // app config
 const app = express()
-const port = process.env.PORT || 4000
+const port = process.env.PORT || 4001
 
 // Debug: Check if environment variables are loaded
 console.log('Environment check:')
@@ -145,4 +145,15 @@ app.get("/api/health", (req, res) => {
   });
 });
 
-app.listen(port, () => console.log(`Server started on PORT:${port}`))
+const server = app.listen(port, () => console.log(`Server started on PORT:${port}`))
+
+server.on("error", (error) => {
+  if (error.code === "EADDRINUSE") {
+    console.error(`❌ Port ${port} is still in use.`)
+    console.error(`💡 Run: npm run prestart`)
+    console.error(`💡 Or set a different PORT in backend/.env`)
+  } else {
+    console.error("❌ Server failed to start:", error.message)
+  }
+  process.exit(1)
+})

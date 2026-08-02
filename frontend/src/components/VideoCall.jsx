@@ -488,7 +488,7 @@ const VideoCall = ({ sessionId, userType, onEndCall }) => {
                                 key={index}
                                 className={`p-2 sm:p-3 rounded-lg max-w-xs ${
                                     msg.sender === userType
-                                        ? 'bg-blue-500 text-white ml-auto'
+                                        ? 'bg-orange-500 text-white ml-auto'
                                         : 'bg-gray-200 text-gray-800'
                                 }`}
                             >
@@ -509,12 +509,12 @@ const VideoCall = ({ sessionId, userType, onEndCall }) => {
                             onChange={(e) => setNewMessage(e.target.value)}
                             onKeyPress={(e) => e.key === 'Enter' && sendMessage()}
                             placeholder="Type a message..."
-                            className="flex-1 border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+                            className="flex-1 border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-orange-500"
                         />
                         <button
                             onClick={sendMessage}
                             disabled={!newMessage.trim()}
-                            className="bg-blue-500 hover:bg-blue-600 disabled:bg-gray-400 text-white px-3 sm:px-4 py-2 rounded-lg text-sm transition-colors"
+                            className="bg-orange-500 hover:bg-orange-600 disabled:bg-gray-400 text-white px-3 sm:px-4 py-2 rounded-lg text-sm transition-colors"
                         >
                             📤
                         </button>
